@@ -3,6 +3,8 @@
 Lightweight intrusion check + qemu-guest-agent hardening for Linux KVM VPS (Debian / Ubuntu).
 One bash script, no new packages, ~0.1-0.3 s CPU and ~10 MB per hourly run.
 
+Incident write-up (中文 / English): https://api-cloud.cc/case-studies.html#case-sec1
+
 > **Read your provider's Terms of Service first.** Some providers require qemu-guest-agent
 > and run their own checks through `guest-exec`; restricting it can get your VPS suspended.
 > In that case skip step 1 and use only the detection script (it labels, never hides, those calls).
